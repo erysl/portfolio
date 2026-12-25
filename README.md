@@ -15,6 +15,10 @@ Aspirujący **Embedded Software Engineer** z silnym nastawieniem na warstwę spr
 - **mgr inż.** — **Politechnika Poznańska**, kierunek: **Elektrotechnika**, specjalność: **Systemy Napędowe w Przemyśle i Elektromobilności**
 
 ---
+### 💼 Doświadczenie zawodowe
+- **Młodszy inżynier produkcji** — **TECHBIT** *(10.2025 – obecnie)*
+  Ręczny montaż komponentów SMD i THT, Obsługa i programowanie AOI oraz maszyny do lutowania selektywnego ERSA VERSAFLOW ON, kontrola zgodności ze standardem **IPC-A-610**.
+---
 
 ### 🛠️ Technologie i narzędzia
 
